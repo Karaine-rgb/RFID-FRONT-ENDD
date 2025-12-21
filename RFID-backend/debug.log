@@ -1,0 +1,1040 @@
+INFO 2025-12-20 10:57:00,640 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 10:58:38,231 log "GET /admin/ HTTP/1.1" 302 0
+INFO 2025-12-20 10:58:38,846 log "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4084
+INFO 2025-12-20 10:58:39,726 log "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+INFO 2025-12-20 10:58:39,733 log "GET /static/admin/css/responsive.css HTTP/1.1" 200 16194
+INFO 2025-12-20 10:58:39,727 log "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+INFO 2025-12-20 10:58:39,744 log "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 3538
+INFO 2025-12-20 10:58:39,746 log "GET /static/admin/css/login.css HTTP/1.1" 200 951
+INFO 2025-12-20 10:58:39,750 log "GET /static/admin/css/base.css HTTP/1.1" 200 23100
+INFO 2025-12-20 10:58:39,827 log "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+WARNING 2025-12-20 10:58:39,919 log Not Found: /favicon.ico
+WARNING 2025-12-20 10:58:39,921 log "GET /favicon.ico HTTP/1.1" 404 2219
+INFO 2025-12-20 10:59:04,174 log "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2025-12-20 10:59:04,420 log "GET /admin/ HTTP/1.1" 200 6572
+INFO 2025-12-20 10:59:04,548 log "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+INFO 2025-12-20 10:59:04,603 log "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 978
+INFO 2025-12-20 10:59:04,604 log "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 593
+INFO 2025-12-20 10:59:40,477 log "GET /admin/auth/group/add/ HTTP/1.1" 200 15413
+INFO 2025-12-20 10:59:40,636 log "GET /static/admin/css/forms.css HTTP/1.1" 200 8844
+INFO 2025-12-20 10:59:40,647 log "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+INFO 2025-12-20 10:59:40,669 log "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9777
+INFO 2025-12-20 10:59:40,679 log "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+INFO 2025-12-20 10:59:40,695 log "GET /static/admin/css/widgets.css HTTP/1.1" 200 11811
+INFO 2025-12-20 10:59:40,746 log "GET /static/admin/js/SelectBox.js HTTP/1.1" 200 4530
+INFO 2025-12-20 10:59:40,756 log "GET /static/admin/js/actions.js HTTP/1.1" 200 8076
+INFO 2025-12-20 10:59:40,764 log "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+INFO 2025-12-20 10:59:40,780 log "GET /static/admin/js/SelectFilter2.js HTTP/1.1" 200 16428
+INFO 2025-12-20 10:59:40,808 log "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+INFO 2025-12-20 10:59:40,821 log "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+INFO 2025-12-20 10:59:40,865 log "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+INFO 2025-12-20 10:59:40,885 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 10:59:40,946 log "GET /static/admin/js/change_form.js HTTP/1.1" 200 606
+INFO 2025-12-20 10:59:41,128 log "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+INFO 2025-12-20 10:59:41,384 log "GET /static/admin/img/search.svg HTTP/1.1" 200 607
+INFO 2025-12-20 10:59:41,392 log "GET /static/admin/img/selector-icons.svg HTTP/1.1" 200 2387
+INFO 2025-12-20 10:59:49,697 log "GET /admin/authtoken/tokenproxy/add/ HTTP/1.1" 200 8949
+INFO 2025-12-20 10:59:50,148 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:00:14,235 log "GET /admin/auth/group/add/ HTTP/1.1" 200 15413
+INFO 2025-12-20 11:00:15,812 log "GET /admin/ HTTP/1.1" 200 6572
+INFO 2025-12-20 11:00:37,882 log "GET /admin/auth/group/ HTTP/1.1" 200 8540
+INFO 2025-12-20 11:00:38,119 log "GET /static/admin/css/changelists.css HTTP/1.1" 200 7501
+INFO 2025-12-20 11:00:38,175 log "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+INFO 2025-12-20 11:00:38,230 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:00:38,297 log "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 593
+INFO 2025-12-20 11:00:43,058 log "GET /admin/ HTTP/1.1" 200 6572
+INFO 2025-12-20 11:00:45,455 log "GET /admin/auth/group/add/ HTTP/1.1" 200 15413
+INFO 2025-12-20 11:00:45,709 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:01:04,006 log "GET /admin/auth/group/add/ HTTP/1.1" 200 15413
+INFO 2025-12-20 11:01:04,306 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:01:15,099 log "GET /admin/auth/ HTTP/1.1" 200 5484
+INFO 2025-12-20 11:01:17,751 log "GET /admin/auth/group/add/ HTTP/1.1" 200 15413
+INFO 2025-12-20 11:01:18,026 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:01:42,755 log "GET /admin/ HTTP/1.1" 200 6572
+INFO 2025-12-20 11:01:48,186 log "GET /admin/auth/group/ HTTP/1.1" 200 8540
+INFO 2025-12-20 11:01:48,518 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:01:59,337 log "GET /admin/auth/group/add/ HTTP/1.1" 200 15413
+INFO 2025-12-20 11:01:59,706 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:02:09,551 log "GET /admin/ HTTP/1.1" 200 6572
+INFO 2025-12-20 11:02:41,323 log "GET /admin/ HTTP/1.1" 200 6572
+INFO 2025-12-20 11:02:45,283 log "GET /admin/authtoken/tokenproxy/add/ HTTP/1.1" 200 8949
+INFO 2025-12-20 11:02:45,621 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:02:50,728 log "POST /admin/authtoken/tokenproxy/add/ HTTP/1.1" 302 0
+INFO 2025-12-20 11:02:50,920 log "GET /admin/authtoken/tokenproxy/ HTTP/1.1" 200 9889
+INFO 2025-12-20 11:02:51,078 log "GET /static/admin/img/icon-yes-dark.svg HTTP/1.1" 200 558
+INFO 2025-12-20 11:02:51,082 log "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 200 1761
+INFO 2025-12-20 11:02:55,031 log "GET /admin/authtoken/tokenproxy/2/change/ HTTP/1.1" 200 9281
+INFO 2025-12-20 11:02:55,369 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:03:00,632 log "GET /admin/authtoken/tokenproxy/ HTTP/1.1" 200 9651
+INFO 2025-12-20 11:03:02,049 log "GET /admin/authtoken/tokenproxy/add/ HTTP/1.1" 200 8949
+INFO 2025-12-20 11:03:07,560 log "POST /admin/authtoken/tokenproxy/add/ HTTP/1.1" 302 0
+INFO 2025-12-20 11:03:07,831 log "GET /admin/authtoken/tokenproxy/ HTTP/1.1" 200 10128
+INFO 2025-12-20 11:03:14,492 log "GET /admin/authtoken/tokenproxy/add/ HTTP/1.1" 200 8949
+INFO 2025-12-20 11:03:19,288 log "POST /admin/authtoken/tokenproxy/add/ HTTP/1.1" 302 0
+INFO 2025-12-20 11:03:19,521 log "GET /admin/authtoken/tokenproxy/ HTTP/1.1" 200 10362
+INFO 2025-12-20 11:03:26,678 log "GET /admin/auth/group/ HTTP/1.1" 200 8540
+INFO 2025-12-20 11:03:27,154 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:03:30,459 log "GET /admin/auth/group/ HTTP/1.1" 200 8540
+INFO 2025-12-20 11:03:30,826 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:03:32,031 log "GET /admin/auth/group/add/ HTTP/1.1" 200 15413
+INFO 2025-12-20 11:03:32,304 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-12-20 11:04:28,493 log Not Found: /api/
+WARNING 2025-12-20 11:04:28,496 log "GET /api/ HTTP/1.1" 404 2198
+INFO 2025-12-20 11:05:12,961 log "GET /admin/ HTTP/1.1" 200 7757
+INFO 2025-12-20 11:05:19,748 log "GET / HTTP/1.1" 200 12068
+INFO 2025-12-20 11:05:39,586 log "GET /admin/ HTTP/1.1" 200 7757
+INFO 2025-12-20 11:05:48,670 log "GET /admin/authtoken/tokenproxy/1/change/ HTTP/1.1" 200 9281
+INFO 2025-12-20 11:05:49,080 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:05:53,891 log "GET /admin/authtoken/tokenproxy/1/history/ HTTP/1.1" 200 7310
+INFO 2025-12-20 11:06:22,862 log "GET / HTTP/1.1" 200 12068
+INFO 2025-12-20 11:06:54,593 log "GET / HTTP/1.1" 200 12068
+INFO 2025-12-20 11:08:58,721 log "GET /admin/ HTTP/1.1" 200 7757
+INFO 2025-12-20 11:09:08,206 log "GET /admin/auth/group/ HTTP/1.1" 200 8540
+INFO 2025-12-20 11:09:08,485 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:09:15,844 log "GET /admin/authtoken/tokenproxy/ HTTP/1.1" 200 10124
+INFO 2025-12-20 11:09:19,030 log "GET /admin/auth/group/ HTTP/1.1" 200 8540
+INFO 2025-12-20 11:09:19,341 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:09:23,475 log "GET /admin/auth/group/add/ HTTP/1.1" 200 15413
+INFO 2025-12-20 11:09:23,904 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:09:36,149 log "GET /admin/ HTTP/1.1" 200 7757
+INFO 2025-12-20 11:14:31,461 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\fuel_system\admin.py changed, reloading.
+INFO 2025-12-20 11:14:34,398 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 11:16:12,452 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\fuel_system\admin.py changed, reloading.
+INFO 2025-12-20 11:16:15,019 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 11:16:19,089 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\fuel_system\admin.py changed, reloading.
+INFO 2025-12-20 11:16:21,749 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 11:16:23,432 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\fuel_system\admin.py changed, reloading.
+INFO 2025-12-20 11:16:26,109 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 11:16:39,423 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\fuel_system\admin.py changed, reloading.
+INFO 2025-12-20 11:16:41,647 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 11:17:41,321 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\fuel_system\admin.py changed, reloading.
+INFO 2025-12-20 11:17:43,515 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 11:21:17,127 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 11:25:25,339 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\fuel_system\admin.py changed, reloading.
+INFO 2025-12-20 11:25:28,572 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 11:26:57,130 log "GET /admin/ HTTP/1.1" 200 14811
+INFO 2025-12-20 11:27:09,991 log "GET /admin/fuel_system/alert/ HTTP/1.1" 200 33007
+INFO 2025-12-20 11:27:10,317 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:27:10,433 log "GET /static/admin/img/icon-yes.svg HTTP/1.1" 200 558
+INFO 2025-12-20 11:27:10,451 log "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 200 928
+INFO 2025-12-20 11:27:10,470 log "GET /static/admin/img/icon-no.svg HTTP/1.1" 200 645
+INFO 2025-12-20 11:27:24,959 log "GET /admin/auth/group/ HTTP/1.1" 200 13690
+INFO 2025-12-20 11:27:25,340 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:30:12,001 log "GET /admin/fuel_system/alert/ HTTP/1.1" 200 33007
+INFO 2025-12-20 11:30:12,270 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:30:17,086 log "GET /admin/fuel_system/alert/30/change/ HTTP/1.1" 200 36257
+INFO 2025-12-20 11:30:17,372 log "GET /static/admin/js/calendar.js HTTP/1.1" 200 9159
+INFO 2025-12-20 11:30:17,388 log "GET /static/admin/js/admin/DateTimeShortcuts.js HTTP/1.1" 200 19698
+INFO 2025-12-20 11:30:17,428 log "GET /static/admin/img/icon-deletelink.svg HTTP/1.1" 200 689
+INFO 2025-12-20 11:30:17,455 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:30:17,626 log "GET /static/admin/img/icon-clock.svg HTTP/1.1" 200 805
+INFO 2025-12-20 11:30:17,634 log "GET /static/admin/img/icon-calendar.svg HTTP/1.1" 200 1112
+INFO 2025-12-20 11:31:21,658 log "GET /admin/fuel_system/vehicle/ HTTP/1.1" 200 26777
+INFO 2025-12-20 11:31:21,907 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:31:24,521 log "GET /admin/fuel_system/vehicle/20/change/ HTTP/1.1" 200 18858
+INFO 2025-12-20 11:31:24,939 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-12-20 11:32:04,706 log Not Found: /api/
+WARNING 2025-12-20 11:32:04,710 log "GET /api/ HTTP/1.1" 404 2198
+INFO 2025-12-20 11:33:48,267 log "GET /admin/fuel_system/mlmodelmetrics/ HTTP/1.1" 200 17813
+INFO 2025-12-20 11:33:48,533 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:33:51,200 log "GET /admin/fuel_system/mlmodelmetrics/3/change/ HTTP/1.1" 200 20357
+INFO 2025-12-20 11:33:51,533 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:33:56,974 log "GET /admin/auth/group/ HTTP/1.1" 200 13690
+INFO 2025-12-20 11:33:57,439 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:34:01,614 log "GET /admin/authtoken/tokenproxy/ HTTP/1.1" 200 15274
+INFO 2025-12-20 11:34:04,929 log "GET /admin/authtoken/tokenproxy/2/change/ HTTP/1.1" 200 15321
+INFO 2025-12-20 11:34:05,165 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 11:34:09,266 log "GET /admin/authtoken/tokenproxy/ HTTP/1.1" 200 15274
+WARNING 2025-12-20 11:34:40,074 log Not Found: /api/vehicles/
+WARNING 2025-12-20 11:34:40,077 log "GET /api/vehicles/ HTTP/1.1" 404 2225
+WARNING 2025-12-20 11:35:35,560 log Not Found: /api/
+WARNING 2025-12-20 11:35:35,562 log "GET /api/ HTTP/1.1" 404 2198
+WARNING 2025-12-20 11:39:50,870 log Not Found: /api/
+WARNING 2025-12-20 11:39:50,874 log "GET /api/ HTTP/1.1" 404 2198
+INFO 2025-12-20 11:40:11,037 log "GET /admin/ HTTP/1.1" 200 14811
+INFO 2025-12-20 13:33:24,490 log "GET /admin/fuel_system/fuelingtransaction/ HTTP/1.1" 200 78921
+INFO 2025-12-20 13:33:24,574 log "GET /static/admin/css/base.css HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:24,578 log "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:24,582 log "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:24,582 log "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:24,586 log "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:24,589 log "GET /static/admin/css/changelists.css HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:24,595 log "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:24,596 log "GET /static/admin/js/core.js HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:24,596 log "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:24,596 log "GET /static/admin/js/jquery.init.js HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:24,597 log "GET /static/admin/js/actions.js HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:24,605 log "GET /static/admin/js/urlify.js HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:24,605 log "GET /static/admin/js/prepopulate.js HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:24,608 log "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:24,615 log "GET /static/admin/img/search.svg HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:24,624 log "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:24,635 log "GET /static/admin/js/filters.js HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:24,685 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 13:33:24,727 log "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:24,731 log "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:24,736 log "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:24,736 log "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:35,093 log "GET /admin/fuel_system/fuelingtransaction/150/change/ HTTP/1.1" 200 29061
+INFO 2025-12-20 13:33:35,150 log "GET /static/admin/css/forms.css HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:35,151 log "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:35,163 log "GET /static/admin/css/widgets.css HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:35,163 log "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:35,172 log "GET /static/admin/img/icon-deletelink.svg HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:35,180 log "GET /static/admin/js/change_form.js HTTP/1.1" 304 0
+INFO 2025-12-20 13:33:35,325 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 13:33:51,542 log "GET /admin/fuel_system/fuelingtransaction/ HTTP/1.1" 200 78921
+INFO 2025-12-20 13:34:06,275 log "GET /admin/fuel_system/driver/ HTTP/1.1" 200 24257
+INFO 2025-12-20 13:34:06,409 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 13:34:13,557 log "GET /admin/fuel_system/driver/20/change/ HTTP/1.1" 200 20288
+INFO 2025-12-20 13:34:13,671 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 13:34:22,260 log "GET /admin/fuel_system/authorizationlog/ HTTP/1.1" 200 67747
+INFO 2025-12-20 13:34:22,368 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 13:34:24,198 log "GET /admin/fuel_system/fuelpump/ HTTP/1.1" 200 25496
+INFO 2025-12-20 13:34:24,305 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 13:34:28,248 log "GET /admin/fuel_system/fuelpump/15/change/ HTTP/1.1" 200 19454
+INFO 2025-12-20 13:34:28,308 log "GET /static/admin/js/calendar.js HTTP/1.1" 304 0
+INFO 2025-12-20 13:34:28,308 log "GET /static/admin/js/admin/DateTimeShortcuts.js HTTP/1.1" 304 0
+INFO 2025-12-20 13:34:28,383 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 13:34:28,439 log "GET /static/admin/img/icon-calendar.svg HTTP/1.1" 304 0
+INFO 2025-12-20 13:34:28,440 log "GET /static/admin/img/icon-clock.svg HTTP/1.1" 304 0
+INFO 2025-12-20 13:35:01,851 log "GET /admin/fuel_system/mlmodelmetrics/ HTTP/1.1" 200 17813
+INFO 2025-12-20 13:35:01,903 log "GET /static/admin/img/icon-yes.svg HTTP/1.1" 304 0
+INFO 2025-12-20 13:35:01,903 log "GET /static/admin/img/icon-no.svg HTTP/1.1" 304 0
+INFO 2025-12-20 13:35:01,961 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 13:35:04,818 log "GET /admin/fuel_system/mlmodelmetrics/3/change/ HTTP/1.1" 200 20357
+INFO 2025-12-20 13:35:05,043 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 13:35:08,908 log "GET /admin/fuel_system/mlmodelmetrics/ HTTP/1.1" 200 17813
+INFO 2025-12-20 13:35:12,351 log "GET /admin/fuel_system/user/ HTTP/1.1" 200 18500
+INFO 2025-12-20 13:35:12,463 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 13:35:15,327 log "GET /admin/fuel_system/user/1/change/ HTTP/1.1" 200 32508
+INFO 2025-12-20 13:35:15,386 log "GET /static/admin/js/SelectBox.js HTTP/1.1" 304 0
+INFO 2025-12-20 13:35:15,387 log "GET /static/admin/js/SelectFilter2.js HTTP/1.1" 304 0
+INFO 2025-12-20 13:35:15,457 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 13:35:15,511 log "GET /static/admin/img/selector-icons.svg HTTP/1.1" 304 0
+INFO 2025-12-20 13:35:24,083 log "GET /admin/fuel_system/user/ HTTP/1.1" 200 18500
+INFO 2025-12-20 13:35:24,201 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 13:35:26,283 log "GET /admin/fuel_system/user/2/change/ HTTP/1.1" 200 32473
+INFO 2025-12-20 13:35:26,391 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 13:35:31,222 log "GET /admin/fuel_system/vehiclefuelstation/ HTTP/1.1" 200 33453
+INFO 2025-12-20 13:35:31,335 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 13:35:36,333 log "GET /admin/fuel_system/vehiclefuelstation/1/change/ HTTP/1.1" 200 21816
+INFO 2025-12-20 13:35:36,446 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 13:35:57,558 log "GET /admin/fuel_system/vehicle/ HTTP/1.1" 200 26777
+INFO 2025-12-20 13:35:57,666 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 13:36:08,044 log "GET /admin/fuel_system/vehiclefuelstation/ HTTP/1.1" 200 33453
+INFO 2025-12-20 13:36:08,146 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 13:36:17,292 log "GET /admin/fuel_system/alert/ HTTP/1.1" 200 33007
+INFO 2025-12-20 13:36:17,404 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 13:37:31,060 log "GET /admin/fuel_system/alert/add/ HTTP/1.1" 200 35792
+INFO 2025-12-20 13:37:31,185 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 13:37:38,905 log "GET /admin/fuel_system/alert/ HTTP/1.1" 200 33007
+INFO 2025-12-20 14:07:20,386 log "GET /admin/fuel_system/alert/ HTTP/1.1" 200 33007
+INFO 2025-12-20 14:07:20,733 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 14:07:44,503 log "GET /admin/fuel_system/alert/30/change/ HTTP/1.1" 200 36257
+INFO 2025-12-20 14:07:44,817 log "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-12-20 14:14:50,859 log "GET /admin/fuel_system/alert/30/history/ HTTP/1.1" 200 12055
+INFO 2025-12-20 14:15:40,168 log "GET /admin/fuel_system/alert/30/change/ HTTP/1.1" 200 36257
+INFO 2025-12-20 14:18:32,083 log "GET /admin/fuel_system/ HTTP/1.1" 200 11405
+INFO 2025-12-20 14:18:32,245 log "GET /static/admin/css/dashboard.css HTTP/1.1" 304 0
+INFO 2025-12-20 14:19:38,965 log "GET /admin/ HTTP/1.1" 200 14811
+INFO 2025-12-20 14:26:45,263 log "GET /admin/ HTTP/1.1" 200 14811
+INFO 2025-12-20 14:39:29,255 autoreload Watching for file changes with StatReloader
+WARNING 2025-12-20 14:39:59,788 log Not Found: /api/
+WARNING 2025-12-20 14:39:59,789 log "GET /api/ HTTP/1.1" 404 2198
+INFO 2025-12-20 14:41:28,006 log "GET /admin/ HTTP/1.1" 200 14811
+INFO 2025-12-20 14:45:23,145 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\rfid_fuel_project\urls.py changed, reloading.
+INFO 2025-12-20 14:45:23,167 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\rfid_fuel_project\urls.py changed, reloading.
+INFO 2025-12-20 14:45:24,337 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 14:45:24,387 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 14:45:25,855 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\rfid_fuel_project\urls.py changed, reloading.
+INFO 2025-12-20 14:45:25,884 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\rfid_fuel_project\urls.py changed, reloading.
+INFO 2025-12-20 14:45:27,155 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 14:45:27,175 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 14:45:28,906 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\rfid_fuel_project\urls.py changed, reloading.
+INFO 2025-12-20 14:45:28,931 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\rfid_fuel_project\urls.py changed, reloading.
+INFO 2025-12-20 14:45:30,006 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 14:45:30,040 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 14:45:58,072 log "GET /admin/ HTTP/1.1" 200 14811
+INFO 2025-12-20 14:46:17,325 log "GET /api/ HTTP/1.1" 200 11313
+INFO 2025-12-20 14:46:17,768 log "GET /static/rest_framework/css/prettify.css HTTP/1.1" 200 817
+INFO 2025-12-20 14:46:17,774 log "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 200 3426
+INFO 2025-12-20 14:46:17,785 log "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 200 121457
+INFO 2025-12-20 14:46:17,792 log "GET /static/rest_framework/css/default.css HTTP/1.1" 200 1152
+INFO 2025-12-20 14:46:17,807 log "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 200 3796
+INFO 2025-12-20 14:46:17,829 log "GET /static/rest_framework/js/csrf.js HTTP/1.1" 200 1793
+INFO 2025-12-20 14:46:17,847 log "GET /static/rest_framework/js/default.js HTTP/1.1" 200 1268
+INFO 2025-12-20 14:46:17,849 log "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 200 13632
+INFO 2025-12-20 14:46:17,856 log "GET /static/rest_framework/img/grid.png HTTP/1.1" 200 1458
+INFO 2025-12-20 14:46:17,864 log "GET /static/rest_framework/js/load-ajax-form.js HTTP/1.1" 200 59
+INFO 2025-12-20 14:46:17,876 log "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 200 39680
+INFO 2025-12-20 14:46:17,926 log "GET /static/rest_framework/js/jquery-3.7.1.min.js HTTP/1.1" 200 87533
+INFO 2025-12-20 14:46:45,594 log "GET /api/vehicles/ HTTP/1.1" 200 43350
+INFO 2025-12-20 14:46:45,788 log "GET /static/rest_framework/fonts/glyphicons-halflings-regular.woff2 HTTP/1.1" 200 18028
+INFO 2025-12-20 14:55:11,089 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\rfid_fuel_project\urls.py changed, reloading.
+INFO 2025-12-20 14:55:11,113 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\rfid_fuel_project\urls.py changed, reloading.
+INFO 2025-12-20 14:55:12,240 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 14:55:12,276 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 15:25:02,716 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 15:26:01,815 log "GET /admin/ HTTP/1.1" 200 14811
+INFO 2025-12-20 15:31:27,862 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 15:31:57,603 log "GET /admin/ HTTP/1.1" 200 14811
+INFO 2025-12-20 15:32:20,360 log "GET /api/vehicles/ HTTP/1.1" 200 43350
+INFO 2025-12-20 15:41:50,693 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 15:42:12,076 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 15:44:55,268 autoreload Watching for file changes with StatReloader
+WARNING 2025-12-20 15:45:56,465 base Session data corrupted
+INFO 2025-12-20 15:45:56,526 log "GET /admin/ HTTP/1.1" 302 0
+WARNING 2025-12-20 15:45:56,602 base Session data corrupted
+INFO 2025-12-20 15:45:56,666 log "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4084
+INFO 2025-12-20 15:45:56,738 log "GET /static/admin/css/base.css HTTP/1.1" 304 0
+INFO 2025-12-20 15:45:56,740 log "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+INFO 2025-12-20 15:45:56,741 log "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+INFO 2025-12-20 15:45:56,745 log "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+INFO 2025-12-20 15:45:56,746 log "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+INFO 2025-12-20 15:45:56,748 log "GET /static/admin/css/login.css HTTP/1.1" 304 0
+INFO 2025-12-20 15:45:56,754 log "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+WARNING 2025-12-20 15:46:09,424 base Session data corrupted
+INFO 2025-12-20 15:46:11,034 log "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2025-12-20 15:46:11,123 log "GET /admin/ HTTP/1.1" 200 14811
+INFO 2025-12-20 15:46:11,185 log "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+INFO 2025-12-20 15:46:11,188 log "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 304 0
+INFO 2025-12-20 16:15:36,793 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 16:17:20,413 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\rfid_fuel_project\settings.py changed, reloading.
+INFO 2025-12-20 16:17:21,485 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 16:17:25,717 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\rfid_fuel_project\settings.py changed, reloading.
+INFO 2025-12-20 16:17:26,782 autoreload Watching for file changes with StatReloader
+ERROR 2025-12-20 16:18:04,260 log Internal Server Error: /api/vehicles/
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\sessions\backends\base.py", line 246, in _get_session
+    return self._session_cache
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'SessionStore' object has no attribute '_session_cache'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: django_session
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 503, in dispatch
+    self.initial(request, *args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 420, in initial
+    self.perform_authentication(request)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 330, in perform_authentication
+    request.user
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\request.py", line 232, in user
+    self._authenticate()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\request.py", line 385, in _authenticate
+    user_auth_tuple = authenticator.authenticate(self)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\authentication.py", line 127, in authenticate
+    if not user or not user.is_active:
+           ^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\utils\functional.py", line 251, in inner
+    self._setup()
+    ~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\utils\functional.py", line 404, in _setup
+    self._wrapped = self._setupfunc()
+                    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\middleware.py", line 40, in <lambda>
+    request.user = SimpleLazyObject(lambda: get_user(request))
+                                            ~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\middleware.py", line 20, in get_user
+    request._cached_user = auth.get_user(request)
+                           ~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\__init__.py", line 311, in get_user
+    user_id = _get_user_session_key(request)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\__init__.py", line 95, in _get_user_session_key
+    return get_user_model()._meta.pk.to_python(request.session[SESSION_KEY])
+                                               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\sessions\backends\base.py", line 55, in __getitem__
+    return self._session[key]
+           ^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\sessions\backends\base.py", line 251, in _get_session
+    self._session_cache = self.load()
+                          ~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\sessions\backends\db.py", line 55, in load
+    s = self._get_session_from_db()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\sessions\backends\db.py", line 34, in _get_session_from_db
+    return self.model.objects.get(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        session_key=self.session_key, expire_date__gt=timezone.now()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 635, in get
+    num = len(clone)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 372, in __len__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 2000, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 95, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\sql\compiler.py", line 1624, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: django_session
+ERROR 2025-12-20 16:18:04,288 log "GET /api/vehicles/ HTTP/1.1" 500 231965
+INFO 2025-12-20 16:18:38,479 log "OPTIONS /api/vehicles/ HTTP/1.1" 200 0
+ERROR 2025-12-20 16:18:38,637 log Internal Server Error: /api/vehicles/
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: users
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 503, in dispatch
+    self.initial(request, *args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 420, in initial
+    self.perform_authentication(request)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 330, in perform_authentication
+    request.user
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\request.py", line 232, in user
+    self._authenticate()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\request.py", line 385, in _authenticate
+    user_auth_tuple = authenticator.authenticate(self)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\authentication.py", line 87, in authenticate
+    return self.authenticate_credentials(userid, password, request)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\authentication.py", line 98, in authenticate_credentials
+    user = authenticate(request=request, **credentials)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\views\decorators\debug.py", line 75, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\__init__.py", line 114, in authenticate
+    user = backend.authenticate(request, **credentials)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\backends.py", line 65, in authenticate
+    user = UserModel._default_manager.get_by_natural_key(username)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\base_user.py", line 37, in get_by_natural_key
+    return self.get(**{self.model.USERNAME_FIELD: username})
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 635, in get
+    num = len(clone)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 372, in __len__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 2000, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 95, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\sql\compiler.py", line 1624, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: users
+ERROR 2025-12-20 16:18:38,648 log "GET /api/vehicles/ HTTP/1.1" 500 212693
+ERROR 2025-12-20 16:18:44,373 log Internal Server Error: /api/vehicles/
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: users
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 503, in dispatch
+    self.initial(request, *args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 420, in initial
+    self.perform_authentication(request)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 330, in perform_authentication
+    request.user
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\request.py", line 232, in user
+    self._authenticate()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\request.py", line 385, in _authenticate
+    user_auth_tuple = authenticator.authenticate(self)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\authentication.py", line 87, in authenticate
+    return self.authenticate_credentials(userid, password, request)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\authentication.py", line 98, in authenticate_credentials
+    user = authenticate(request=request, **credentials)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\views\decorators\debug.py", line 75, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\__init__.py", line 114, in authenticate
+    user = backend.authenticate(request, **credentials)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\backends.py", line 65, in authenticate
+    user = UserModel._default_manager.get_by_natural_key(username)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\base_user.py", line 37, in get_by_natural_key
+    return self.get(**{self.model.USERNAME_FIELD: username})
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 635, in get
+    num = len(clone)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 372, in __len__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 2000, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 95, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\sql\compiler.py", line 1624, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: users
+ERROR 2025-12-20 16:18:44,383 log "GET /api/vehicles/ HTTP/1.1" 500 212711
+ERROR 2025-12-20 16:18:48,251 log Internal Server Error: /api/vehicles/
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: users
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 503, in dispatch
+    self.initial(request, *args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 420, in initial
+    self.perform_authentication(request)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 330, in perform_authentication
+    request.user
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\request.py", line 232, in user
+    self._authenticate()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\request.py", line 385, in _authenticate
+    user_auth_tuple = authenticator.authenticate(self)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\authentication.py", line 87, in authenticate
+    return self.authenticate_credentials(userid, password, request)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\authentication.py", line 98, in authenticate_credentials
+    user = authenticate(request=request, **credentials)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\views\decorators\debug.py", line 75, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\__init__.py", line 114, in authenticate
+    user = backend.authenticate(request, **credentials)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\backends.py", line 65, in authenticate
+    user = UserModel._default_manager.get_by_natural_key(username)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\base_user.py", line 37, in get_by_natural_key
+    return self.get(**{self.model.USERNAME_FIELD: username})
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 635, in get
+    num = len(clone)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 372, in __len__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 2000, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 95, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\sql\compiler.py", line 1624, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: users
+ERROR 2025-12-20 16:18:48,262 log "GET /api/vehicles/ HTTP/1.1" 500 212711
+ERROR 2025-12-20 16:18:49,071 log Internal Server Error: /api/vehicles/
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: users
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 503, in dispatch
+    self.initial(request, *args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 420, in initial
+    self.perform_authentication(request)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 330, in perform_authentication
+    request.user
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\request.py", line 232, in user
+    self._authenticate()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\request.py", line 385, in _authenticate
+    user_auth_tuple = authenticator.authenticate(self)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\authentication.py", line 87, in authenticate
+    return self.authenticate_credentials(userid, password, request)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\authentication.py", line 98, in authenticate_credentials
+    user = authenticate(request=request, **credentials)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\views\decorators\debug.py", line 75, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\__init__.py", line 114, in authenticate
+    user = backend.authenticate(request, **credentials)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\backends.py", line 65, in authenticate
+    user = UserModel._default_manager.get_by_natural_key(username)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\base_user.py", line 37, in get_by_natural_key
+    return self.get(**{self.model.USERNAME_FIELD: username})
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 635, in get
+    num = len(clone)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 372, in __len__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 2000, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 95, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\sql\compiler.py", line 1624, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: users
+ERROR 2025-12-20 16:18:49,082 log "GET /api/vehicles/ HTTP/1.1" 500 212711
+ERROR 2025-12-20 16:19:06,495 log Internal Server Error: /api/vehicles/
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: users
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 503, in dispatch
+    self.initial(request, *args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 420, in initial
+    self.perform_authentication(request)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 330, in perform_authentication
+    request.user
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\request.py", line 232, in user
+    self._authenticate()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\request.py", line 385, in _authenticate
+    user_auth_tuple = authenticator.authenticate(self)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\authentication.py", line 87, in authenticate
+    return self.authenticate_credentials(userid, password, request)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\authentication.py", line 98, in authenticate_credentials
+    user = authenticate(request=request, **credentials)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\views\decorators\debug.py", line 75, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\__init__.py", line 114, in authenticate
+    user = backend.authenticate(request, **credentials)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\backends.py", line 65, in authenticate
+    user = UserModel._default_manager.get_by_natural_key(username)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\base_user.py", line 37, in get_by_natural_key
+    return self.get(**{self.model.USERNAME_FIELD: username})
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 635, in get
+    num = len(clone)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 372, in __len__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 2000, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 95, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\sql\compiler.py", line 1624, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: users
+ERROR 2025-12-20 16:19:06,505 log "GET /api/vehicles/ HTTP/1.1" 500 212711
+ERROR 2025-12-20 16:19:08,192 log Internal Server Error: /api/vehicles/
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: users
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 503, in dispatch
+    self.initial(request, *args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 420, in initial
+    self.perform_authentication(request)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\views.py", line 330, in perform_authentication
+    request.user
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\request.py", line 232, in user
+    self._authenticate()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\request.py", line 385, in _authenticate
+    user_auth_tuple = authenticator.authenticate(self)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\authentication.py", line 87, in authenticate
+    return self.authenticate_credentials(userid, password, request)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rest_framework\authentication.py", line 98, in authenticate_credentials
+    user = authenticate(request=request, **credentials)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\views\decorators\debug.py", line 75, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\__init__.py", line 114, in authenticate
+    user = backend.authenticate(request, **credentials)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\backends.py", line 65, in authenticate
+    user = UserModel._default_manager.get_by_natural_key(username)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\contrib\auth\base_user.py", line 37, in get_by_natural_key
+    return self.get(**{self.model.USERNAME_FIELD: username})
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 635, in get
+    num = len(clone)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 372, in __len__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 2000, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\query.py", line 95, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\models\sql\compiler.py", line 1624, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: users
+ERROR 2025-12-20 16:19:08,208 log "GET /api/vehicles/ HTTP/1.1" 500 212711
+INFO 2025-12-20 16:22:17,235 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\rfid_fuel_project\settings.py changed, reloading.
+INFO 2025-12-20 16:22:18,303 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 16:22:24,900 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\rfid_fuel_project\settings.py changed, reloading.
+INFO 2025-12-20 16:22:26,123 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 16:22:30,197 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\rfid_fuel_project\settings.py changed, reloading.
+INFO 2025-12-20 16:22:31,242 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 16:22:39,535 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\rfid_fuel_project\settings.py changed, reloading.
+INFO 2025-12-20 16:22:40,678 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 16:22:47,889 autoreload C:\Users\user\OneDrive\Documents\RFID-backend\rfid_fuel_project\settings.py changed, reloading.
+INFO 2025-12-20 16:22:48,950 autoreload Watching for file changes with StatReloader
+INFO 2025-12-20 16:22:57,771 log "GET /api/vehicles/ HTTP/1.1" 200 43350
