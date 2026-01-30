@@ -23,8 +23,28 @@ class DriverSerializer(serializers.ModelSerializer):
         ]
         read_only_fields = ['created_at', 'updated_at']
 
+class FuelingTransactionSerializer(serializers.ModelSerializer):
+    vehicle_license_plate = serializers.CharField(source='vehicle.license_plate', read_only=True)
+    pump_number = serializers.CharField(source='pump.pump_number', read_only=True)
+    station_name = serializers.CharField(source='pump.station.station_name', read_only=True)
+    authorized_by_username = serializers.CharField(source='authorized_by.username', read_only=True)
+    
+    class Meta:
+        model = FuelingTransaction
+        fields = [
+            'id', 'vehicle', 'vehicle_license_plate', 'pump', 'pump_number',
+            'station_name', 'rfid_tag', 'fuel_volume', 'fuel_cost',
+            'transaction_time', 'duration_seconds', 'status',
+            'ml_classification', 'ml_confidence', 'authorized_by',
+            'authorized_by_username', 'notes', 'created_at'
+        ]
+        read_only_fields = ['id', 'transaction_time', 'created_at']
+
 class VehicleSerializer(serializers.ModelSerializer):
-    driver = DriverSerializer(read_only=True)
+    # Using the related_name='driver' from your models.py
+    driver_details = DriverSerializer(source='driver', read_only=True)
+    driver_name = serializers.SerializerMethodField()
+    recent_fuel_history = serializers.SerializerMethodField()
     authorized_stations_count = serializers.SerializerMethodField()
     
     class Meta:
@@ -32,15 +52,31 @@ class VehicleSerializer(serializers.ModelSerializer):
         fields = [
             'id', 'rfid_tag', 'license_plate', 'owner_name', 
             'vehicle_model', 'fuel_capacity', 'status', 
-            'driver', 'authorized_stations_count',
-            'created_at', 'updated_at'
+            'driver_details', 'driver_name', 'recent_fuel_history',
+            'authorized_stations_count', 'created_at', 'updated_at'
         ]
         read_only_fields = ['id', 'created_at', 'updated_at']
     
+    def get_driver_name(self, obj):
+        # Because of OneToOneField related_name='driver', 
+        # obj.driver refers to the Driver instance
+        try:
+            if hasattr(obj, 'driver'):
+                return obj.driver.driver_name
+            return "Unassigned"
+        except Exception:
+            return "Unassigned"
+
+    def get_recent_fuel_history(self, obj):
+        # Fetch last 5 transactions for the history panel in React
+        try:
+            transactions = FuelingTransaction.objects.filter(vehicle=obj).order_by('-transaction_time')[:5]
+            return FuelingTransactionSerializer(transactions, many=True).data
+        except Exception:
+            return []
+
     def get_authorized_stations_count(self, obj):
-        return obj.authorized_stations.filter(
-            vehiclefuelstation__is_active=True
-        ).count()
+        return obj.authorized_stations.count()
 
 class FuelStationSerializer(serializers.ModelSerializer):
     pumps_count = serializers.SerializerMethodField()
@@ -69,26 +105,7 @@ class FuelPumpSerializer(serializers.ModelSerializer):
         ]
         read_only_fields = ['id', 'created_at', 'updated_at']
 
-class FuelingTransactionSerializer(serializers.ModelSerializer):
-    vehicle_license_plate = serializers.CharField(source='vehicle.license_plate', read_only=True)
-    pump_number = serializers.CharField(source='pump.pump_number', read_only=True)
-    station_name = serializers.CharField(source='pump.station.station_name', read_only=True)
-    authorized_by_username = serializers.CharField(source='authorized_by.username', read_only=True)
-    
-    class Meta:
-        model = FuelingTransaction
-        fields = [
-            'id', 'vehicle', 'vehicle_license_plate', 'pump', 'pump_number',
-            'station_name', 'rfid_tag', 'fuel_volume', 'fuel_cost',
-            'transaction_time', 'duration_seconds', 'status',
-            'ml_classification', 'ml_confidence', 'authorized_by',
-            'authorized_by_username', 'notes', 'created_at'
-        ]
-        read_only_fields = ['id', 'transaction_time', 'created_at']
-
 class FuelingTransactionCreateSerializer(serializers.ModelSerializer):
-    """Serializer for creating transactions (from microcontroller)"""
-    
     class Meta:
         model = FuelingTransaction
         fields = [
@@ -97,11 +114,8 @@ class FuelingTransactionCreateSerializer(serializers.ModelSerializer):
         ]
     
     def validate(self, data):
-        # Verify RFID tag matches vehicle
         if data['vehicle'].rfid_tag != data['rfid_tag']:
-            raise serializers.ValidationError(
-                "RFID tag does not match the vehicle"
-            )
+            raise serializers.ValidationError("RFID tag does not match the vehicle")
         return data
 
 class AlertSerializer(serializers.ModelSerializer):
@@ -118,16 +132,8 @@ class AlertSerializer(serializers.ModelSerializer):
         read_only_fields = ['id', 'created_at']
 
 class AuthorizationLogSerializer(serializers.ModelSerializer):
-    vehicle_license_plate = serializers.CharField(
-        source='vehicle.license_plate', 
-        read_only=True,
-        allow_null=True
-    )
-    pump_number = serializers.CharField(
-        source='pump.pump_number', 
-        read_only=True,
-        allow_null=True
-    )
+    vehicle_license_plate = serializers.CharField(source='vehicle.license_plate', read_only=True, allow_null=True)
+    pump_number = serializers.CharField(source='pump.pump_number', read_only=True, allow_null=True)
     
     class Meta:
         model = AuthorizationLog
@@ -162,15 +168,9 @@ class VehicleFuelStationSerializer(serializers.ModelSerializer):
         ]
         read_only_fields = ['id', 'authorized_date']
 
-# Special serializer for RFID authorization endpoint
 class RFIDAuthorizationRequestSerializer(serializers.Serializer):
     rfid_tag = serializers.CharField(max_length=50)
     pump_id = serializers.IntegerField()
-    
-    def validate_rfid_tag(self, value):
-        if not value:
-            raise serializers.ValidationError("RFID tag is required")
-        return value
 
 class RFIDAuthorizationResponseSerializer(serializers.Serializer):
     authorized = serializers.BooleanField()
@@ -179,7 +179,6 @@ class RFIDAuthorizationResponseSerializer(serializers.Serializer):
     message = serializers.CharField()
     denial_reason = serializers.CharField(allow_null=True, required=False)
 
-# Dashboard statistics serializer
 class DashboardStatsSerializer(serializers.Serializer):
     total_vehicles = serializers.IntegerField()
     active_vehicles = serializers.IntegerField()
